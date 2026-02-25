@@ -1,0 +1,10 @@
+# Archivos de todo el proyecto
+
+# ---- Base de datos
+
+util/database
+
+.idea/
+
+#Llaves
+.env

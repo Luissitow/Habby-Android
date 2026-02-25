@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "53597663363",
+    "project_id": "habbybyzyber",
+    "storage_bucket": "habbybyzyber.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:53597663363:android:f015e24cb1ee847fb1abb6",
+        "android_client_info": {
+          "package_name": "com.example.habby_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBc0eolbjtUZOChWomv8ihf55WXoGDbA_A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
